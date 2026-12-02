@@ -1,4 +1,4 @@
-Hi 👋 My name is Mohammadhadi Farokhi
+Hi 👋 I`m Mohammadhadi Farokhi
 =====================================
 
 \-MSc Computer Science - DBA - Industrial managment - Data Science
